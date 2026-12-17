@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#f6b66c"/><text x="32" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="32" fill="#14101c">yg</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <path d="M58 116a70 70 0 0 1 140 0" stroke="#B83227" stroke-width="18" stroke-linecap="round" />
+  <path d="m62 164 36-40 29 31 35-43 33 52" stroke="#E8DCC8" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter" />
+  <path d="m82 188-19 19 19 19M174 188l19 19-19 19" stroke="#E8DCC8" stroke-width="12" stroke-linecap="square" />
+  <path d="m142 184-28 50" stroke="#C58B32" stroke-width="14" stroke-linecap="square" />
+</svg>
