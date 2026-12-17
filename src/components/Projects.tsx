@@ -7,7 +7,7 @@ import FilterButton from './motion/FilterButton'
 import Icon from './common/Icon'
 import SectionHeading from './common/SectionHeading'
 import Tags from './common/Tags'
-import { Card } from '@/components/ui/card'
+import { Card } from './ui/card'
 import type { Language, Project, Translation } from '../types/portfolio'
 
 interface ProjectCardProps {
@@ -98,7 +98,7 @@ export default function Projects() {
           const leaving = !visibleProjects.some(item => item.id === project.id)
           return (
             <animated.div
-              className="project-motion"
+              className={cx('project-motion', project.featured && 'project-motion-featured')}
               style={{ ...style, pointerEvents: leaving ? 'none' : 'auto' }}
               aria-hidden={leaving ? true : undefined}
             >

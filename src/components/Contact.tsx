@@ -3,13 +3,13 @@ import { usePortfolio } from '../context/PortfolioContext'
 import SpringLink from './motion/SpringLink'
 import FloatingAccent from './motion/FloatingAccent'
 import type { Translation } from '../types/portfolio'
-import { Card } from '@/components/ui/card'
+import { Card } from './ui/card'
 
 function ContactPath({ path }: { path: Translation['contactPaths'][number] }) {
   const { data, t, contactSocial } = usePortfolio()
   const emailUrl = `mailto:${data.profile.email}?subject=${encodeURIComponent(path.title)}&body=${encodeURIComponent(path.message)}`
   return (
-    <Card id={path.id} className="contact-path" tabIndex={-1}>
+    <Card id={path.id} className="contact-path" tabIndex={-1} data-aos="portfolio-up">
       <h3>{path.title}</h3>
       <p>{path.description}</p>
       <div className="contact-path-actions">

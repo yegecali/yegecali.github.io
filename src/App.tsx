@@ -29,11 +29,7 @@ function PortfolioPage() {
   useAos(rootRef, filter, language, data.effects.aos)
 
   return (
-    <div
-      id="top"
-      className="site-shell relative isolate mx-auto w-[calc(100%-80px)] max-w-[1180px] [--header-height:80px] [--layout-top:24px] min-[1400px]:w-[1180px] max-[1050px]:w-[calc(100%-48px)] max-[760px]:w-[calc(100%-40px)] max-[760px]:max-w-[520px] max-[760px]:[--header-height:64px] max-[760px]:[--layout-top:18px] max-[360px]:w-[calc(100%-30px)]"
-      ref={rootRef}
-    >
+    <div id="top" className="site-shell" ref={rootRef}>
       <ParticlesBackground />
       <a href="#main" className="skip-link">
         {t.skipLink}

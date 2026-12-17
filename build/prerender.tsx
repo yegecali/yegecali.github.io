@@ -23,6 +23,14 @@ const html = template.replace(placeholder, () => `<div id="root">${markup}</div>
 assert.equal((html.match(/<h1\b/g) ?? []).length, 1, 'Exactly one main heading is required')
 assert.ok(html.includes(escapeHtml(data.profile.name)), 'Missing rendered identity')
 assert.ok(
+  html.includes(`property="og:image" content="${siteUrl}${data.profile.avatar.path}"`),
+  'Missing social preview image',
+)
+assert.ok(
+  html.includes('name="twitter:card" content="summary_large_image"'),
+  'Missing large social card',
+)
+assert.ok(
   html.includes(escapeHtml(data.translations[data.defaultLanguage].aboutText)),
   'Missing rendered bio',
 )
@@ -42,9 +50,21 @@ assert.ok(!html.includes('__PORTFOLIO_'), 'Unresolved metadata placeholders')
 const jsonLd = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1]
 assert.ok(jsonLd, 'Missing structured data')
 assert.equal(JSON.parse(jsonLd)['@context'], 'https://schema.org')
+const graph = JSON.parse(jsonLd)['@graph'] as Array<{ '@type': string }>
+for (const type of ['WebSite', 'ProfilePage', 'Person'])
+  assert.ok(graph.some(entity => entity['@type'] === type), `Missing ${type} structured data`)
 assert.ok(
   readFileSync(resolve('dist/sitemap.xml'), 'utf8').includes(`<loc>${siteUrl}</loc>`),
   'Missing sitemap URL',
+)
+assert.ok(
+  readFileSync(resolve('dist', data.profile.avatar.path)).length > 0,
+  'Missing social preview image asset',
+)
+assert.equal(
+  readFileSync(resolve('dist/favicon.svg'), 'utf8'),
+  readFileSync(resolve('public/favicon.svg'), 'utf8'),
+  'The brand SVG must be used as the favicon',
 )
 
 writeFileSync(filename, html)

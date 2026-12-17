@@ -4,7 +4,7 @@ import SectionHeading from './common/SectionHeading'
 import Tags from './common/Tags'
 import Icon from './common/Icon'
 import type { Job, Language, Translation } from '../types/portfolio'
-import { Card } from '@/components/ui/card'
+import { Card } from './ui/card'
 
 interface ExperienceCardProps {
   job: Job
@@ -12,19 +12,18 @@ interface ExperienceCardProps {
   t: Translation
 }
 
-// Only the first couple of highlights show by default; the rest move into the
-// "show more" details alongside the extended bullet points.
-const VISIBLE_HIGHLIGHTS = 2
+// Keep the collapsed card concise; remaining highlights stay in the details panel.
+const VISIBLE_HIGHLIGHTS = 1
 
 function splitHighlights(highlights: string[]) {
   return { visible: highlights.slice(0, VISIBLE_HIGHLIGHTS), rest: highlights.slice(VISIBLE_HIGHLIGHTS) }
 }
 
-function ExperienceCard({ job, language, t }: ExperienceCardProps) {
+function ExperienceCard({ job, language, t, index }: ExperienceCardProps & { index: number }) {
   const copy = job.content[language]
   const { visible, rest } = splitHighlights(copy.highlights)
   return (
-    <li className="experience-step">
+    <li className="experience-step" data-aos="portfolio-up" data-aos-delay={index * 60}>
       <div className="experience-timeline-date">
         <time className="experience-year-start" dateTime={job.startYear}>
           {job.startYear}
@@ -59,6 +58,15 @@ function ExperienceCard({ job, language, t }: ExperienceCardProps) {
               <p className="experience-meta">
                 <Icon name="map-pin" size={13} />
                 {job.location}
+              </p>
+              <p className="experience-mobile-period">
+                <time dateTime={job.startYear}>{job.startYear}</time>
+                <span aria-hidden="true">—</span>
+                {job.endYear ? (
+                  <time dateTime={job.endYear}>{job.endYear}</time>
+                ) : (
+                  <span className="experience-current">{t.present}</span>
+                )}
               </p>
             </div>
           </header>
@@ -104,11 +112,11 @@ export default function Experience() {
       />
       <p className="section-description">{t.experienceDescription}</p>
       <ol className="experience-timeline">
-        {data.experience.map(job => (
-          <ExperienceCard key={job.id} job={job} language={language} t={t} />
+        {data.experience.map((job, index) => (
+          <ExperienceCard key={job.id} job={job} language={language} t={t} index={index} />
         ))}
       </ol>
-      <article className="education-card">
+      <article className="education-card" data-aos="portfolio-up">
         <Icon name="code" size={24} />
         <div>
           <span className="experience-label">{t.educationLabel}</span>

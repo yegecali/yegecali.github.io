@@ -13,10 +13,10 @@
     }
   ],
   "metadata": {
-    "title": "Yemi Genderson | Ingeniero de Software Backend Java y Cloud",
+    "title": "Yemi Genderson | Ingeniero Backend Java, Spring y Azure",
     "description": {
-      "es": "Portafolio de Yemi Genderson, ingeniero de software especializado en Java, microservicios y Azure.",
-      "en": "Portfolio of Yemi Genderson, software engineer focused on Java, microservices and Azure."
+      "es": "Ingeniero backend en Lima especializado en Java, Spring Boot, Spring WebFlux, microservicios reactivos y Azure. Experiencia bancaria, APIs resilientes y cloud.",
+      "en": "Backend software engineer in Lima, Peru, focused on Java, Spring Boot, reactive microservices and Azure. Explore banking experience, resilient APIs and cloud projects."
     },
     "siteUrl": "https://yegecali.github.io/",
     "siteName": "Yemi Genderson — Portfolio",
@@ -545,7 +545,7 @@
       "hello": "Hola, soy",
       "title": "De una buena idea",
       "title2": "a un sistema que responde.",
-      "intro": "Soy Yemi, ingeniero de software backend. Construyo APIs y microservicios con Java reactivo y Azure para resolver problemas reales, con seguridad y rendimiento desde el diseño.",
+      "intro": "Soy Yemi, ingeniero de software backend en Lima. Desarrollo APIs y microservicios con Java, Spring y Azure, con foco en sistemas reactivos, resiliencia y seguridad.",
       "connect": "Conectemos",
       "profile": "Ingeniero de Software Backend",
       "bio": "Soy ingeniero de sistemas especializado en desarrollo backend con Java, microservicios y Azure.",
@@ -664,7 +664,7 @@
       "hello": "Hi, I’m",
       "title": "From a good idea",
       "title2": "to a system that delivers.",
-      "intro": "I’m Yemi, a backend software engineer. I build APIs and microservices with reactive Java and Azure to solve real problems, with security and performance designed in from the start.",
+      "intro": "I’m Yemi, a backend software engineer in Lima, Peru. I build APIs and microservices with Java, Spring and Azure, focusing on reactive, resilient and secure systems.",
       "connect": "Let’s connect",
       "profile": "Backend Software Engineer",
       "bio": "I am a systems engineer specializing in Java backend development, microservices and Azure.",
@@ -778,7 +778,7 @@
   },
   "effects": {
     "aos": {
-      "duration": 450,
+      "duration": 360,
       "offset": 32,
       "once": true
     },

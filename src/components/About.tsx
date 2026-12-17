@@ -11,7 +11,7 @@ export default function About() {
       </p>
       <div className="values">
         {t.values.map((value, index) => (
-          <article key={value.title} data-aos="portfolio-up" data-aos-delay={index * 100}>
+          <article key={value.title} data-aos="portfolio-up" data-aos-delay={index * 60}>
             <span>{String(index + 1).padStart(2, '0')}</span>
             <h3>{value.title}</h3>
             <p>{value.description}</p>

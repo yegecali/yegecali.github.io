@@ -94,7 +94,7 @@
 }
 .experience-company {
   color: var(--primary);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   margin: 0;
 }
@@ -115,6 +115,9 @@
   font-weight: 500;
   line-height: 1.2;
 }
+.experience-mobile-period {
+  display: none;
+}
 .experience-card .experience-contributions {
   margin: 0 0 12px;
   color: $text-muted;
@@ -131,7 +134,7 @@
   border-radius: 999px;
   background: var(--chip-background);
   color: var(--primary);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
   line-height: 1.5;
   &::before {
@@ -151,7 +154,7 @@
   align-items: center;
   gap: 6px;
   color: $text-muted;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.7;
   margin: 0;
   > span {
@@ -163,7 +166,7 @@
 .experience-summary,
 .experience-highlights {
   color: var(--text-secondary, #b2b8cb);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.8;
 }
 .experience-summary {
@@ -197,7 +200,7 @@
     padding: 12px 0;
     cursor: pointer;
     color: $text-primary;
-    font-size: 13px;
+    font-size: 14px;
     list-style: none;
     &:focus-visible {
       outline: 2px solid $focus-ring;
@@ -278,6 +281,32 @@
 }
 
 @include down(mobile) {
+  .experience-timeline {
+    padding-left: 0;
+    border-left: 0;
+    gap: 16px;
+    > li::before {
+      display: none;
+    }
+  }
+  .experience-timeline-date {
+    display: none;
+  }
+  .experience-mobile-period {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 6px 0 0;
+    color: $text-muted;
+    font: 500 11px/1.4 $font-heading;
+    .experience-current {
+      font-family: $font-body;
+    }
+  }
+  .experience-mobile-period time:first-child {
+    color: $text-primary;
+    font-weight: 600;
+  }
   .experience-header {
     align-items: center;
     flex-direction: row;
@@ -304,7 +333,7 @@
     min-width: 0;
   }
   .experience-company {
-    font-size: 12px;
+    font-size: 13px;
   }
   .experience-card h3 {
     font-size: 17px;

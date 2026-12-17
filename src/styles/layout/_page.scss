@@ -1,5 +1,41 @@
 @use '../abstracts' as *;
 
+.site-shell {
+  --header-height: 80px;
+  --layout-top: 24px;
+  position: relative;
+  isolation: isolate;
+  width: min($content-width, calc(100% - 80px));
+  margin-inline: auto;
+}
+
 .main-content {
   counter-reset: portfolio-section;
+}
+
+@include up(wide) {
+  .site-shell {
+    width: $content-width;
+  }
+}
+
+@include down(tablet) {
+  .site-shell {
+    width: calc(100% - 48px);
+  }
+}
+
+@include down(mobile) {
+  .site-shell {
+    --header-height: 64px;
+    --layout-top: 18px;
+    max-width: 520px;
+    width: calc(100% - 40px);
+  }
+}
+
+@include down(small) {
+  .site-shell {
+    width: calc(100% - 30px);
+  }
 }

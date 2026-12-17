@@ -5,8 +5,8 @@
   grid-template-columns: minmax(0, 1.7fr) minmax(260px, 1fr);
   align-items: center;
   align-content: center;
-  min-height: calc(100vh - var(--header-height) - var(--layout-top));
-  min-height: calc(100dvh - var(--header-height) - var(--layout-top));
+  min-height: min(900px, calc(100vh - var(--header-height) - var(--layout-top)));
+  min-height: min(900px, calc(100dvh - var(--header-height) - var(--layout-top)));
   column-gap: clamp(32px, 5vw, 80px);
   row-gap: 36px;
   padding: 28px 0 32px;

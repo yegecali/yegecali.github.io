@@ -2,7 +2,7 @@ import { animated, useSpring } from '@react-spring/web'
 import type { ReactNode } from 'react'
 import { usePortfolio } from '../../context/PortfolioContext'
 import { useMotion } from '../../context/MotionContext'
-import { Button } from '@/components/ui/button'
+import { Button } from '../ui/button'
 
 export default function FilterButton({
   active,

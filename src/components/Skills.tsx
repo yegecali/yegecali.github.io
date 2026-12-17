@@ -18,8 +18,13 @@ export default function Skills() {
     <section id="skills" className="content-section scroll-mt-[30px] pt-[62px] max-[760px]:pt-11">
       <SectionHeading eyebrow={t.stack} title={t.stackTitle} marker={data.sections.skills.marker} />
       <div className="featured-skills">
-        {data.featuredSkills.map(skill => (
-          <SpringCard className={`featured-skill featured-skill-${skill.id}`} key={skill.id}>
+        {data.featuredSkills.map((skill, index) => (
+          <SpringCard
+            className={`featured-skill featured-skill-${skill.id}`}
+            data-aos="portfolio-up"
+            data-aos-delay={index * 60}
+            key={skill.id}
+          >
             <Icon name={featuredIconNames[skill.id] ?? 'layers'} size={32} />
             <h3>{skill.id === 'architecture' ? t.architectureName : skill.name}</h3>
             <p>{t[skill.descriptionKey]}</p>
