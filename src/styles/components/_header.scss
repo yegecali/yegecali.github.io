@@ -22,22 +22,31 @@
 }
 
 .logo {
-  background: #f6b66c;
-  color: #14101c;
-  border-radius: 11px;
+  display: block;
   width: 36px;
   height: 36px;
-  display: grid;
-  place-items: center;
-  font-size: 17px;
-  position: relative;
+  flex: 0 0 36px;
+  border-radius: 11px;
 }
-
-.logo span {
-  font-size: 9px;
-  position: absolute;
-  right: 5px;
-  top: 3px;
+.brand-mark-arch,
+.brand-mark-structure,
+.brand-mark-accent {
+  fill: none;
+  stroke-linecap: square;
+}
+.brand-mark-arch {
+  stroke: var(--primary);
+  stroke-width: 18px;
+  stroke-linecap: round;
+}
+.brand-mark-structure {
+  stroke: var(--text-primary);
+  stroke-width: 15px;
+  stroke-linejoin: miter;
+}
+.brand-mark-accent {
+  stroke: var(--secondary);
+  stroke-width: 14px;
 }
 
 .header nav {

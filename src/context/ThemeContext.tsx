@@ -18,31 +18,27 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   // The server and first client render match; the head script already applies
   // the real palette before hydration, preventing a flash of the other theme.
   const [mode, updateMode] = useState<ThemeMode>(settings.defaultMode)
-  const [systemDark, setSystemDark] = useState(true)
   const [ready, setReady] = useState(false)
-  const theme = resolveTheme(mode, systemDark)
+  const theme = resolveTheme(mode)
 
   useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: dark)')
     const readPreference = () => {
       try {
         const saved = window.localStorage.getItem(settings.storageKey)
-        return isThemeMode(saved) ? saved : settings.defaultMode
+        if (isThemeMode(saved)) return saved
+        if (saved === 'system') window.localStorage.setItem(settings.storageKey, settings.defaultMode)
+        return settings.defaultMode
       } catch {
         return settings.defaultMode
       }
     }
     updateMode(readPreference())
-    setSystemDark(media.matches)
     setReady(true)
-    const onSystemChange = (event: MediaQueryListEvent) => setSystemDark(event.matches)
     const onStorage = (event: StorageEvent) => {
       if (event.key === settings.storageKey || event.key === null) updateMode(readPreference())
     }
-    media.addEventListener('change', onSystemChange)
     window.addEventListener('storage', onStorage)
     return () => {
-      media.removeEventListener('change', onSystemChange)
       window.removeEventListener('storage', onStorage)
     }
   }, [settings])

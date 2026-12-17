@@ -2,6 +2,7 @@ import { animated, useSpring } from '@react-spring/web'
 import type { ReactNode } from 'react'
 import { usePortfolio } from '../../context/PortfolioContext'
 import { useMotion } from '../../context/MotionContext'
+import { Button } from '@/components/ui/button'
 
 export default function FilterButton({
   active,
@@ -22,9 +23,14 @@ export default function FilterButton({
     pause: !pageVisible,
   })
   return (
-    <button aria-pressed={active} onClick={onClick} className={`spring-filter${active ? ' active' : ''}`}>
+    <Button
+      variant={active ? 'filterActive' : 'filter'}
+      aria-pressed={active}
+      onClick={onClick}
+      className="spring-filter"
+    >
       <animated.span className="filter-indicator" aria-hidden="true" style={indicator} />
       {children}
-    </button>
+    </Button>
   )
 }

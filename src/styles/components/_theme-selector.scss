@@ -11,8 +11,7 @@
   flex-shrink: 0;
 }
 
-.theme-toggle,
-.theme-system {
+.theme-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -74,11 +73,6 @@
   transform: translateX(22px);
 }
 
-.theme-system[aria-pressed='true'] {
-  color: var(--accent-text, #f5d4a9);
-  border-color: var(--border-hover, #b69d7970);
-}
-
 @include down(mobile) {
   .header-tools {
     gap: 8px;
@@ -96,8 +90,7 @@
     display: none;
   }
 
-  .theme-toggle,
-  .theme-system {
+  .theme-toggle {
     min-height: 34px;
     padding: 5px 6px;
   }

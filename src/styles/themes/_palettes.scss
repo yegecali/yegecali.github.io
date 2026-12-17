@@ -1,51 +1,120 @@
-// Runtime tokens keep all component files shared between both themes.
-@mixin light-palette {
-  color-scheme: light;
-  --page-background: #f7f4ee;
-  --page-glow:
-    radial-gradient(ellipse at 0 5%, #e9d7c680, transparent 35%),
-    radial-gradient(ellipse at 100% 35%, #ded6ee60, transparent 40%);
-  --text-primary: #272c3a;
-  --text-secondary: #505969;
-  --text-muted: #5b6375;
-  --text-quiet: #626979;
-  --accent: #954e20;
-  --accent-text: #88441c;
-  --focus-ring: #9f4e20;
-  --border: #ddd8ce;
-  --border-hover: #a77447;
-  --card-background: #fffdf9;
-  --control-background: #eae5dc;
-  --chip-background: #f0ece5;
-  --filter-background: #ead7c3;
-  --button-background: #292e3f;
-  --button-text: #fffdf9;
-  --button-hover: #3d445b;
-  --download-border: #ffffff40;
-  --social-icon: #343747;
-  --ghost-code: #34374708;
-  --purple-text: #74469b;
-  --purple-background: #e7dbf2;
-  --profile-background: linear-gradient(155deg, #fffdf9, #f4f0e9 70%, #ece7de);
-  --github-background:
-    radial-gradient(ellipse at 0 0, #e7e1ef80, transparent 70%), linear-gradient(140deg, #fffdf9, #f1edf5);
-  --focus-background: linear-gradient(120deg, #eee5f6, #f7f1fc);
-  --contact-background: linear-gradient(120deg, #f0dfcc, #fcf7ef);
+@use 'sass:map';
+@use 'sass:string';
+
+// Brand tokens are shared by the existing component-level color variables.
+// Adding a theme means adding one entry here, not touching a parallel mixin.
+$themes: (
+  light: (
+    color-scheme: light,
+    background: #faf8f4,
+    surface: #ffffff,
+    surface-secondary: #f0ebe3,
+    primary: #b83227,
+    secondary: #946019,
+    text-primary: #18212b,
+    text-secondary: #57606a,
+    border: #ddd6cb,
+    success: #15803d,
+    warning: #a16207,
+    error: #b91c1c,
+    info: #1d4ed8,
+    on-primary: #ffffff,
+    page-background: var(--background),
+    page-glow: string.unquote(
+        'radial-gradient(ellipse at 0 5%, #b8322710, transparent 35%), radial-gradient(ellipse at 100% 35%, #9460190b, transparent 40%)'
+      ),
+    text-muted: #57606a,
+    text-quiet: #57606a,
+    accent: var(--secondary),
+    accent-text: var(--primary),
+    focus-ring: var(--primary),
+    border-hover: string.unquote('#b8322770'),
+    card-background: var(--surface),
+    control-background: var(--surface-secondary),
+    chip-background: var(--surface-secondary),
+    filter-background: string.unquote('#b8322714'),
+    button-background: var(--primary),
+    button-text: var(--on-primary),
+    button-hover: #a52b22,
+    download-border: string.unquote('#ffffff40'),
+    social-icon: #18212b,
+    ghost-code: string.unquote('#18212b08'),
+    purple-text: #1d4ed8,
+    purple-background: string.unquote('#1d4ed814'),
+    profile-background: linear-gradient(155deg, var(--surface), var(--surface-secondary)),
+    github-background: string.unquote(
+        'radial-gradient(ellipse at 0 0, #b8322710, transparent 70%), linear-gradient(140deg, var(--surface), var(--surface-secondary))'
+      ),
+    focus-background: linear-gradient(120deg, #f0ebe3, #faf8f4),
+    contact-background: linear-gradient(120deg, #f0ebe3, #faf8f4),
+  ),
+  dark: (
+    color-scheme: dark,
+    background: #0d1117,
+    surface: #161b22,
+    surface-secondary: #21262d,
+    primary: #f87171,
+    secondary: #c58b32,
+    text-primary: #e8dcc8,
+    text-secondary: #9ca3af,
+    border: #30363d,
+    success: #4ade80,
+    warning: #fbbf24,
+    error: #f87171,
+    info: #60a5fa,
+    on-primary: #0d1117,
+    page-background: var(--background),
+    page-glow: string.unquote(
+        'radial-gradient(ellipse at 0 5%, #f871710d, transparent 35%), radial-gradient(ellipse at 100% 35%, #c58b320a, transparent 40%)'
+      ),
+    text-muted: #9ca3af,
+    text-quiet: #9ca3af,
+    accent: var(--secondary),
+    accent-text: var(--primary),
+    focus-ring: var(--primary),
+    border-hover: string.unquote('#f8717170'),
+    card-background: var(--surface),
+    control-background: var(--surface-secondary),
+    chip-background: var(--surface-secondary),
+    filter-background: string.unquote('#c58b3218'),
+    button-background: var(--primary),
+    button-text: var(--on-primary),
+    button-hover: #fb8585,
+    download-border: string.unquote('#ffffff30'),
+    social-icon: #e8dcc8,
+    ghost-code: string.unquote('#e8dcc808'),
+    purple-text: #60a5fa,
+    purple-background: string.unquote('#60a5fa18'),
+    profile-background: linear-gradient(155deg, var(--surface-secondary), var(--surface)),
+    github-background: string.unquote(
+        'radial-gradient(ellipse at 0 0, #c58b3212, transparent 70%), linear-gradient(140deg, var(--surface), var(--background))'
+      ),
+    focus-background: linear-gradient(120deg, var(--surface-secondary), var(--surface)),
+    contact-background: string.unquote('linear-gradient(120deg, #c58b3218, var(--surface))'),
+  ),
+);
+
+@mixin palette($name) {
+  $theme: map.get($themes, $name);
+  color-scheme: map.get($theme, color-scheme);
+
+  @each $property, $value in $theme {
+    @if $property != color-scheme {
+      --#{$property}: #{$value};
+    }
+  }
+}
+
+:root {
+  @include palette(dark);
 }
 
 :root[data-theme='dark'] {
-  color-scheme: dark;
+  @include palette(dark);
 }
 
 :root[data-theme='light'] {
-  @include light-palette;
-}
-
-// Also follow the OS without JavaScript when no explicit theme is applied.
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme]) {
-    @include light-palette;
-  }
+  @include palette(light);
 }
 
 // The blue brand card and project illustrations retain their dark canvases.
@@ -58,6 +127,6 @@
 }
 
 :root[data-theme='light'] .portrait {
-  border-color: #f4f0e9;
-  box-shadow: 0 14px 30px #49342114;
+  border-color: #f0ebe3;
+  box-shadow: 0 14px 30px #18212b14;
 }

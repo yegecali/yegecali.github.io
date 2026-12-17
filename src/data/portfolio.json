@@ -21,7 +21,7 @@
     "siteUrl": "https://yegecali.github.io/",
     "siteName": "Yemi Genderson — Portfolio",
     "openGraphLocale": "es_PE",
-    "themeColor": "#0b1120",
+    "themeColor": "#0d1117",
     "searchConsoleVerification": ""
   },
   "brand": {
@@ -281,19 +281,19 @@
   ],
   "sections": {
     "connections": {
-      "marker": "01 — CONNECT"
+      "marker": "CONNECT"
     },
     "projects": {
-      "marker": "03 — BUILD"
+      "marker": "BUILD"
     },
     "skills": {
-      "marker": "04 — TOOLKIT"
+      "marker": "TOOLKIT"
     },
     "about": {
-      "marker": "05 — HUMAN"
+      "marker": "HUMAN"
     },
     "experience": {
-      "marker": "02 — EXPERIENCE"
+      "marker": "EXPERIENCE"
     }
   },
   "projectFilters": [
@@ -603,6 +603,7 @@
       "experienceLabel": "TRAYECTORIA PROFESIONAL",
       "experienceTitle": "Backend en el mundo real.",
       "experienceDescription": "Microservicios, identidad digital y cloud en entornos bancarios.",
+      "experienceYears": "años de experiencia profesional",
       "present": "Actualidad",
       "experienceContributions": "Aportes principales",
       "experienceDetails": "Ver responsabilidades y logros",
@@ -611,12 +612,10 @@
       "educationDegree": "Ingeniería de Sistemas",
       "downloadCv": "Descargar CV",
       "themeLabel": "Tema de color",
-      "themeSystem": "Sistema",
       "themeLight": "Claro",
       "themeDark": "Oscuro",
       "themeToLight": "Activar tema claro",
       "themeToDark": "Activar tema oscuro",
-      "themeUseSystem": "Usar tema del sistema",
       "capabilities": "Diseño APIs y microservicios reactivos, integro servicios en la nube y construyo soluciones seguras, observables y preparadas para alta concurrencia.",
       "learnMore": "¿Quieres conocer más de mí?",
       "contactLabel": "HAGÁMOSLO REALIDAD",
@@ -723,6 +722,7 @@
       "experienceLabel": "PROFESSIONAL JOURNEY",
       "experienceTitle": "Backend in the real world.",
       "experienceDescription": "Microservices, digital identity and cloud in banking environments.",
+      "experienceYears": "years of professional experience",
       "present": "Present",
       "experienceContributions": "Key contributions",
       "experienceDetails": "View responsibilities and achievements",
@@ -731,12 +731,10 @@
       "educationDegree": "Systems Engineering",
       "downloadCv": "Download CV",
       "themeLabel": "Color theme",
-      "themeSystem": "System",
       "themeLight": "Light",
       "themeDark": "Dark",
       "themeToLight": "Switch to light theme",
       "themeToDark": "Switch to dark theme",
-      "themeUseSystem": "Use system theme",
       "capabilities": "I design APIs and reactive microservices, integrate cloud services and build secure, observable solutions for highly concurrent workloads.",
       "learnMore": "Want to know more about me?",
       "contactLabel": "LET’S MAKE IT HAPPEN",
@@ -868,6 +866,7 @@
       "id": "bcp",
       "company": "Banco de Crédito del Perú",
       "initials": "BCP",
+      "logo": "logos/experiences/bcp.png",
       "startYear": "2024",
       "endYear": null,
       "location": "Lima, Perú",
@@ -926,6 +925,7 @@
       "id": "ntt-data",
       "company": "NTT DATA LATAM",
       "initials": "NTT",
+      "logo": "logos/experiences/nttdata.png",
       "startYear": "2022",
       "endYear": "2024",
       "location": "Lima, Perú",
@@ -982,18 +982,18 @@
     "endYear": "2018"
   },
   "appearance": {
-    "defaultMode": "system",
+    "defaultMode": "dark",
     "storageKey": "yemi-portfolio-theme",
     "browserColors": {
-      "dark": "#090c16",
-      "light": "#f7f4ee"
+      "dark": "#0d1117",
+      "light": "#faf8f4"
     },
     "lightParticleColors": [
-      "#9b632e",
-      "#807196",
-      "#477f86"
+      "#b83227",
+      "#946019",
+      "#57606a"
     ],
-    "lightParticleLine": "#9393a4"
+    "lightParticleLine": "#ddd6cb"
   },
   "featuredSkills": [
     {

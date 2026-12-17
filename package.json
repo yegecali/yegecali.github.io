@@ -18,13 +18,18 @@
   "dependencies": {
     "@react-spring/web": "^10.1.2",
     "aos": "^2.3.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.93.0",
     "particles.js": "^2.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-icons": "^5.7.0"
+    "react-icons": "^5.7.0",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/aos": "^3.0.8",
     "@types/node": "^22.20.5",
     "@types/react": "^18.3.31",
@@ -37,6 +42,7 @@
     "pdfkit": "^0.20.2",
     "prettier": "^3.9.10",
     "sass": "^1.107.1",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.72.1",
     "vite": "^6.0.0"

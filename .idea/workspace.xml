@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8844a342-59f8-46d2-a455-9564a8daf1a7" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/cv/Yemi-Genderson-Backend-Java.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/public/cv/Yemi-Genderson-Backend-Java.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/generate-cv.mjs" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/generate-cv.mjs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/App.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/App.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/About.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/About.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Connections.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Contact.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Contact.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Experience.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Experience.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Footer.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Footer.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Header.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Header.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Intro.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Intro.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ProfileSidebar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ProfileSidebar.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Projects.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Projects.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/Skills.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/Skills.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/ThemeSelector.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/ThemeSelector.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/common/ExternalLink.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/common/ExternalLink.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/common/Icon.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/common/Icon.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/common/Tags.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/common/Tags.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/motion/FilterButton.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/motion/FilterButton.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/motion/SpringLink.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/motion/SpringLink.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/context/ThemeContext.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/context/ThemeContext.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/data/portfolio.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/data/portfolio.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lib/theme.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/lib/theme.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/base/_keyframes.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/base/_keyframes.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_connections.scss" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_contact.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_contact.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_effects.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_effects.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_experience.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_experience.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_footer.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_footer.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_header.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_header.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_intro.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_intro.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_profile.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_profile.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_projects.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_projects.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_shared.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_shared.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/components/_theme-selector.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/components/_theme-selector.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/layout/_page.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/layout/_page.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/main.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/main.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/themes/_palettes.scss" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/themes/_palettes.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/types/portfolio.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/types/portfolio.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vite.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/vite.config.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0666469110366348" />
+      <entry key="MS500" value="1.7660751804205488" />
+      <entry key="S2" value="3.396563497009373" />
+      <entry key="S5" value="5.483628221372904" />
+      <entry key="S10" value="7.324706748797627" />
+      <entry key="S30" value="9.65194141451845" />
+      <entry key="S60" value="12.324892711349104" />
+      <entry key="M2" value="19.53529008715171" />
+      <entry key="M5" value="39.544991145476935" />
+      <entry key="M10" value="63.1589590923175" />
+      <entry key="M15" value="80.55622126447163" />
+      <entry key="M30" value="133.47086833826629" />
+      <entry key="H1" value="239.19800559912252" />
+      <entry key="H2" value="369.3032362299859" />
+      <entry key="H4" value="476.37863290812504" />
+      <entry key="D1" value="599.6053762420535" />
+      <entry key="W1" value="624.6913235089839" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0108820944749315" />
+      <entry key="MS500" value="1.7507822392910273" />
+      <entry key="S2" value="3.389993128934209" />
+      <entry key="S5" value="5.479364692509811" />
+      <entry key="S10" value="7.321817873621121" />
+      <entry key="S30" value="9.65065180222144" />
+      <entry key="S60" value="12.324058241120742" />
+      <entry key="M2" value="19.534624179585926" />
+      <entry key="M5" value="39.544450017554276" />
+      <entry key="M10" value="63.15851889931462" />
+      <entry key="M15" value="80.55583796386846" />
+      <entry key="M30" value="133.47053231139554" />
+      <entry key="H1" value="239.19768857824957" />
+      <entry key="H2" value="369.30298313959946" />
+      <entry key="H4" value="476.378466596148" />
+      <entry key="D1" value="599.6053407769253" />
+      <entry key="W1" value="624.6913182153662" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3M79EnkmXbKuRbSSNZ8G9uMBQL6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "develop",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "/Users/yegecali/Projects/yegecali.github.io/dist/logos/experiences",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.dev.executor": "Run",
+    "ts.external.directory.path": "/Users/yegecali/Projects/yegecali.github.io/node_modules/typescript/lib"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/dist/logos/experiences" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="dev" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="dev" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.dev" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.8311.213" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8844a342-59f8-46d2-a455-9564a8daf1a7" name="Changes" comment="" />
+      <created>1794690629795</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794690629795</updated>
+      <workItem from="1794690631560" duration="796000" />
+      <workItem from="1797168648353" duration="6373000" />
+      <workItem from="1797466991894" duration="4775000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

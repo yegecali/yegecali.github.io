@@ -4,7 +4,11 @@ import SpringLink from './motion/SpringLink'
 import ProfileSidebar from './ProfileSidebar'
 
 export default function Intro() {
-  const { t } = usePortfolio()
+  const { data, t } = usePortfolio()
+  const startYears = data.experience.map(job => Number(job.startYear)).filter(Number.isFinite)
+  const experienceYears = startYears.length
+    ? Math.max(0, new Date().getFullYear() - Math.min(...startYears))
+    : 0
   return (
     <section className="intro" aria-labelledby="intro-title">
       <div className="intro-copy">
@@ -17,6 +21,12 @@ export default function Intro() {
           <span>{t.title2}</span>
         </h1>
         <p className="intro-description">{t.intro}</p>
+        {experienceYears > 0 && (
+          <p className="intro-experience">
+            <strong>{experienceYears}+</strong>
+            <span>{t.experienceYears}</span>
+          </p>
+        )}
         <div className="intro-actions">
           <SpringLink className="hero-action hero-action-primary" href="#contact-project" external={false}>
             {t.heroProject}

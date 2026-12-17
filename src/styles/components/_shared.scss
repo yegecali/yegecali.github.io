@@ -23,6 +23,7 @@
 }
 
 .section-top {
+  counter-increment: portfolio-section;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -42,6 +43,9 @@
   letter-spacing: 1px;
   color: var(--text-quiet, #70778f);
   white-space: nowrap;
+  &::before {
+    content: counter(portfolio-section, decimal-leading-zero) ' — ';
+  }
 }
 
 .section-top .eyebrow {
@@ -65,15 +69,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 5px;
-}
-
-.tags span {
-  padding: 5px 7px;
-  border: 1px solid $border-subtle;
-  border-radius: 5px;
-  color: var(--text-secondary, #9fa8bf);
-  font-size: 11px;
-  background: var(--chip-background, #ffffff03);
 }
 
 .skip-link {

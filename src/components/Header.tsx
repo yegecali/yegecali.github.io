@@ -3,6 +3,7 @@ import Icon from './common/Icon'
 import { usePortfolio } from '../context/PortfolioContext'
 import SpringLink from './motion/SpringLink'
 import ThemeSelector from './ThemeSelector'
+import BrandMark from './BrandMark'
 
 export default function Header() {
   const { data, t, nextLanguage, toggleLanguage, contactSocial } = usePortfolio()
@@ -34,10 +35,7 @@ export default function Header() {
   return (
     <header className="header" ref={headerRef}>
       <a href="#top" className="wordmark" aria-label={data.profile.name}>
-        <span className="logo">
-          {data.brand.logo}
-          <span aria-hidden="true">↗</span>
-        </span>
+        <BrandMark className="logo" />
         <span>
           {data.brand.name}
           <span className="muted">{data.brand.suffix}</span>

@@ -36,6 +36,18 @@
   font-size: 16px;
   line-height: 1.8;
 }
+.intro-experience {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 16px 0 0;
+  color: var(--text-secondary, #9ca3af);
+  font-size: 12px;
+  strong {
+    color: var(--primary);
+    font: 600 20px/1 $font-heading;
+  }
+}
 .intro-actions {
   display: flex;
   flex-wrap: wrap;
@@ -109,8 +121,12 @@
 @include down(mobile) {
   .intro {
     grid-template-columns: 1fr;
+    // Keep the mobile hero content directly below the header instead of
+    // vertically centering a full viewport and leaving a large empty gap.
+    min-height: auto;
+    align-content: start;
     padding: 12px 0 28px;
-    gap: 24px;
+    gap: 20px;
   }
   .intro h1 {
     font-size: clamp(35px, 8.8vw, 48px);
@@ -137,5 +153,12 @@
   .intro-links {
     margin-top: 14px;
     gap: 4px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-actions {
+    display: grid;
+    grid-template-columns: 1fr;
   }
 }

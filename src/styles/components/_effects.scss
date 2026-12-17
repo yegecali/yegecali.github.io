@@ -75,41 +75,6 @@
   transition: transform 200ms ease;
 }
 
-.experience-step::after {
-  content: '';
-  position: absolute;
-  left: -16px;
-  top: 30px;
-  bottom: -20px;
-  width: 1px;
-  background: color-mix(in srgb, var(--effect-warm) 45%, transparent);
-  transform: scaleY(0);
-  transform-origin: top;
-  transition: transform 600ms ease;
-}
-
-.experience-step:last-child::after {
-  bottom: 0;
-}
-
-.experience-step.is-reached {
-  &::after {
-    transform: scaleY(1);
-  }
-
-  &::before {
-    box-shadow:
-      0 0 0 5px $background,
-      0 0 0 6px color-mix(in srgb, var(--effect-warm) 22%, transparent);
-  }
-}
-
-@include up(mobile) {
-  .experience-step::after {
-    left: -26px;
-  }
-}
-
 // Reserved avatar space is the real loading state; no artificial delays.
 .hero-portrait.is-loading::after {
   content: '';
@@ -211,9 +176,6 @@
 }
 
 @include reduced-motion {
-  .experience-step::after {
-    transform: none;
-  }
   .hero-portrait.is-loading::after {
     background-position: 50% 0;
   }

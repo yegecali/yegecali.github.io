@@ -1,6 +1,7 @@
 import type { ComponentPropsWithoutRef } from 'react'
 import { animated } from '@react-spring/web'
 import useInteractiveSpring from '../../hooks/useInteractiveSpring'
+import { externalLinkAttrs } from '../../lib/external-link'
 
 type SpringLinkProps = Omit<ComponentPropsWithoutRef<'a'>, 'style'> & { external?: boolean }
 
@@ -10,10 +11,9 @@ export default function SpringLink({ children, className = '', external = true, 
     <animated.a
       {...props}
       {...bind}
+      {...(external ? externalLinkAttrs : { target: undefined, rel: undefined })}
       className={`${className} spring-surface`}
       style={style}
-      target={external ? '_blank' : undefined}
-      rel={external ? 'noopener noreferrer' : undefined}
     >
       {children}
     </animated.a>

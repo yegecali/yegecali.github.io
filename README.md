@@ -84,24 +84,23 @@ El Action existente ejecuta `npm run build`, por lo que también comprueba los t
 
 Los comandos de desarrollo y la edición de `portfolio.json` siguen siendo los mismos.
 
-## Estilos SCSS
+## Tailwind CSS y shadcn/ui
 
-`src/main.tsx` importa únicamente `styles/main.scss`, que reúne los módulos con `@use`, incluida la hoja de AOS. Vite compila Sass al ejecutar los comandos habituales; no necesitas generar CSS manualmente.
+La hoja `src/styles/tailwind.css` carga Tailwind CSS 4 y conecta sus colores semánticos con los tokens de `themes/_palettes.scss`. Los modos claro y oscuro comparten así las mismas utilidades (`bg-background`, `text-foreground`, `border-border`, `bg-primary`, entre otras). Los breakpoints responsive se pueden expresar directamente en `className`.
+
+`components.json` configura shadcn/ui para este proyecto. Los componentes reutilizables copiados y adaptados viven en `src/components/ui/`: `Button`, `Card` y `Badge`. `src/lib/utils.ts` exporta `cn()`, que combina `clsx` y `tailwind-merge` para resolver clases condicionales y conflictos.
+
+El layout principal, los filtros de proyectos, las tarjetas de experiencia/proyectos/contacto y las etiquetas ya usan utilidades y componentes de esta base. Sass sigue cargándose desde `src/styles/main.scss` para estilos específicos del portafolio, animaciones, partículas y ajustes de bibliotecas; no hace falta eliminar esas reglas de una sola vez ni perder los detalles visuales existentes.
 
 ```text
-styles/
-  main.scss                 # Entrada de todos los estilos
-  abstracts/
-    _tokens.scss            # Colores, tipografías, ancho y breakpoints
-    _mixins.scss            # Responsive y preferencias de movimiento
-    _index.scss             # Exportaciones compartidas con @forward
-  base/                     # Reset, keyframes y efectos de interacción
-  layout/_page.scss         # Contenedor y distribución de la página
-  components/               # Header, perfil, retrato, proyectos, etc.
-  vendors/_aos.scss         # Ajustes de las animaciones AOS
+src/styles/tailwind.css     # Tailwind v4 y aliases de tokens shadcn
+src/styles/main.scss       # Sass específico del sitio y bibliotecas
+src/components/ui/         # Primitivas shadcn adaptadas
+src/lib/utils.ts           # cn() con clsx y tailwind-merge
+components.json            # Configuración para shadcn CLI
 ```
 
-Los estilos responsive permanecen en el archivo de cada componente. Para cambiar colores o tipografías compartidas, edita `abstracts/_tokens.scss`; para ajustar una sección, abre su archivo en `components/`.
+Para cambiar los colores de ambos temas, edita `src/styles/themes/_palettes.scss`. Para crear un componente shadcn nuevo, usa `components.json`; para una sección con detalles visuales propios, conserva sus reglas Sass en `src/styles/components/`.
 
 Ejemplo de un módulo:
 

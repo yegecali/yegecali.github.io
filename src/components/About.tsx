@@ -4,7 +4,7 @@ import SectionHeading from './common/SectionHeading'
 export default function About() {
   const { data, t } = usePortfolio()
   return (
-    <section id="about" className="content-section">
+    <section id="about" className="content-section scroll-mt-[30px] pt-[62px] max-[760px]:pt-11">
       <SectionHeading eyebrow={t.aboutLabel} title={t.aboutTitle} marker={data.sections.about.marker} />
       <p className="about-text" data-aos="portfolio-up">
         {t.aboutText}

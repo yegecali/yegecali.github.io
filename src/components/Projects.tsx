@@ -1,11 +1,13 @@
 import { animated, useTransition } from '@react-spring/web'
 import { usePortfolio } from '../context/PortfolioContext'
 import { useMotion } from '../context/MotionContext'
+import { cx } from '../lib/cx'
 import SpringLink from './motion/SpringLink'
 import FilterButton from './motion/FilterButton'
 import Icon from './common/Icon'
 import SectionHeading from './common/SectionHeading'
 import Tags from './common/Tags'
+import { Card } from '@/components/ui/card'
 import type { Language, Project, Translation } from '../types/portfolio'
 
 interface ProjectCardProps {
@@ -18,8 +20,8 @@ interface ProjectCardProps {
 
 function ProjectCard({ project, categoryLabel, language, t, leaving }: ProjectCardProps) {
   return (
-    <article
-      className={`project-card${project.featured ? ' project-featured' : ''}`}
+    <Card
+      className={cx('project-card', project.featured && 'project-featured')}
       aria-labelledby={`project-${project.id}`}
     >
       <div className="project-copy">
@@ -53,7 +55,7 @@ function ProjectCard({ project, categoryLabel, language, t, leaving }: ProjectCa
           </div>
         )}
       </div>
-    </article>
+    </Card>
   )
 }
 
@@ -76,14 +78,18 @@ export default function Projects() {
     exitBeforeEnter: true,
   })
   return (
-    <section id="projects" className="content-section">
+    <section id="projects" className="content-section scroll-mt-[30px] pt-[62px] max-[760px]:pt-11">
       <SectionHeading eyebrow={t.work} title={t.workTitle} marker={data.sections.projects.marker} />
       <p className="section-description">{t.workDescription}</p>
       <div className="filters" role="group" aria-label={t.filterLabel}>
         {data.projectFilters.map(item => (
           <FilterButton key={item.id} active={filter === item.id} onClick={() => setFilter(item.id)}>
             {t[item.labelKey]}
-            {item.id === 'all' && <span>{String(data.projects.length).padStart(2, '0')}</span>}
+            {item.id === 'all' && (
+              <span className="rounded bg-secondary px-1 py-0.5 text-[11px]">
+                {String(data.projects.length).padStart(2, '0')}
+              </span>
+            )}
           </FilterButton>
         ))}
       </div>

@@ -4,7 +4,7 @@ import Icon from './common/Icon'
 
 export default function ThemeSelector() {
   const { t } = usePortfolio()
-  const { mode, theme, setMode } = useTheme()
+  const { theme, setMode } = useTheme()
   const dark = theme === 'dark'
   return (
     <div className="theme-control" role="group" aria-label={t.themeLabel}>
@@ -23,16 +23,6 @@ export default function ThemeSelector() {
           <span className="theme-thumb" />
         </span>
         <span className="theme-toggle-label">{dark ? t.themeDark : t.themeLight}</span>
-      </button>
-      <button
-        type="button"
-        className="theme-system"
-        onClick={() => setMode('system')}
-        aria-pressed={mode === 'system'}
-        aria-label={t.themeUseSystem}
-        title={t.themeUseSystem}
-      >
-        <Icon name="monitor" size={15} />
       </button>
     </div>
   )

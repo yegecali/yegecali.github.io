@@ -1,5 +1,61 @@
 @use '../abstracts' as *;
 
+.hero-visual {
+  position: relative;
+  z-index: 1;
+  justify-self: center;
+  width: min(100%, 390px);
+  padding: 26px 18px;
+}
+.hero-tech-orbit {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero-tech {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-hover, #efb67e35);
+  border-radius: 13px;
+  background: var(--profile-background, #171722ef);
+  color: var(--accent-text, #efb67e);
+  box-shadow: 0 8px 28px #0003;
+  font: 600 11px/1 $font-heading;
+  white-space: nowrap;
+  animation: tech-float 5.5s ease-in-out infinite;
+  svg {
+    width: 19px;
+    height: 19px;
+  }
+}
+.hero-tech-java {
+  top: 2%;
+  left: 1%;
+}
+.hero-tech-spring {
+  top: 13%;
+  right: -3%;
+  animation-delay: -1.2s;
+}
+.hero-tech-reactive {
+  top: 42%;
+  left: -8%;
+  animation-delay: -2.4s;
+}
+.hero-tech-docker {
+  right: -6%;
+  bottom: 21%;
+  animation-delay: -3.1s;
+}
+.hero-tech-data {
+  top: 39%;
+  right: -6%;
+  animation-delay: -4s;
+}
 .hero-profile {
   justify-self: center;
   width: min(100%, 340px);
@@ -57,8 +113,14 @@
   gap: 12px;
   margin-top: 16px;
 }
+.hero-social-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
 .hero-cv,
-.hero-github {
+.hero-github,
+.hero-linkedin {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -75,23 +137,32 @@
   padding: 8px 10px;
   border: 1px solid var(--border-hover, #efb67e30);
 }
-.hero-github {
+.hero-github,
+.hero-linkedin {
   width: 44px;
 }
 
 @include down(mobile) {
+  .hero-visual {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+  }
+  .hero-tech-orbit {
+    display: none;
+  }
   .hero-profile {
-    order: -1;
     justify-self: stretch;
     display: grid;
-    grid-template-columns: 76px minmax(0, 1fr);
+    grid-template-columns: 96px minmax(0, 1fr);
     align-items: center;
-    gap: 16px;
+    gap: 20px;
     width: 100%;
-    padding: 0;
-    border: 0;
-    border-radius: 0;
-    background: none;
+    max-width: none;
+    padding: 14px;
+    border: 1px solid var(--border, #30363d);
+    border-radius: 18px;
+    background: var(--surface, #161b22);
     box-shadow: none;
   }
   .hero-portrait {
@@ -121,8 +192,17 @@
     border: 0;
     font-size: 11px;
   }
-  .hero-github {
+  .hero-github,
+  .hero-linkedin {
     width: 32px;
     min-height: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-profile {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 12px;
+    padding: 10px;
   }
 }

@@ -2,6 +2,7 @@ import React from 'react'
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import App from './App'
 import { PortfolioProvider } from './context/PortfolioContext'
+import './styles/tailwind.css'
 import './styles/main.scss'
 
 const root = document.getElementById('root')

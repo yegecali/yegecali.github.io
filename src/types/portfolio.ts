@@ -35,10 +35,15 @@ export const iconNames = [
   'globe',
   'sun',
   'moon',
-  'monitor',
   'menu',
   'x',
   'mail',
+  'java',
+  'spring',
+  'webflux',
+  'docker',
+  'postgresql',
+  'azure',
 ] as const
 export type IconName = (typeof iconNames)[number]
 export const projectTones = ['teal', 'purple', 'amber', 'blue'] as const
@@ -51,10 +56,11 @@ export type Social = Narrow<
   { icon: IconName; descriptionKey: TextKey; actionKey: TextKey }
 >
 export type Project = Narrow<RawPortfolio['projects'][number], { icon: IconName; tone: ProjectTone }>
+export type Job = RawPortfolio['experience'][number]
 export type Skill = Narrow<RawPortfolio['skills'][number], { icon: IconName }>
-export const themeModes = ['system', 'light', 'dark'] as const
+export const themeModes = ['light', 'dark'] as const
 export type ThemeMode = (typeof themeModes)[number]
-export type Theme = Exclude<ThemeMode, 'system'>
+export type Theme = ThemeMode
 export type Appearance = Narrow<RawPortfolio['appearance'], { defaultMode: ThemeMode }>
 export type PortfolioData = Narrow<
   RawPortfolio,

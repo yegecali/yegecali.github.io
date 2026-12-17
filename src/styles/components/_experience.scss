@@ -3,9 +3,9 @@
 // Base layout is a single readable column for narrow screens.
 .experience-timeline {
   list-style: none;
-  padding: 0 0 0 15px;
+  padding: 0 0 0 82px;
   margin: 26px 0;
-  border-left: 1px solid #efb67e38;
+  border-left: 1px solid var(--primary);
   display: grid;
   gap: 28px;
   > li {
@@ -15,14 +15,26 @@
   > li::before {
     content: '';
     position: absolute;
-    left: -20px;
-    top: 27px;
+    left: -83px;
+    top: 17px;
     width: 9px;
     height: 9px;
     border-radius: 50%;
-    background: $accent;
+    background: var(--primary);
     box-shadow: 0 0 0 5px $background;
   }
+}
+.experience-timeline-date {
+  position: absolute;
+  top: 0;
+  left: -69px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  width: 64px;
+  text-align: right;
+  font-family: $font-heading;
 }
 .experience-card {
   border: 1px solid var(--border, #ffffff12);
@@ -59,13 +71,29 @@
   height: 42px;
   flex-shrink: 0;
   border-radius: 12px;
-  border: 1px solid var(--border-hover, #efb67e38);
-  color: $accent;
-  background: #efb67e0b;
+  border: 1px solid var(--border-hover);
+  color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 7%, transparent);
   font: 600 14px $font-heading;
+  img {
+    display: block;
+    width: 100px;
+    height: 48px;
+    object-fit: contain;
+  }
+}
+.company-monogram.has-logo {
+  width: 220px;
+  height: 64px;
+  flex-basis: 220px;
+  border: 0;
+  background: transparent;
+}
+.company-monogram--ntt-data img {
+  transform: scale(2.45);
 }
 .experience-company {
-  color: $accent;
+  color: var(--primary);
   font-size: 13px;
   font-weight: 600;
   margin: 0;
@@ -74,20 +102,18 @@
 .experience-identity {
   min-width: 0;
 }
-.experience-period {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 22px;
-  padding-bottom: 18px;
-  border-bottom: 1px solid $border-subtle;
+.experience-year-start {
+  color: $text-primary;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+.experience-year-end {
   color: $text-muted;
-  font: 500 14px/1.5 $font-heading;
-  > time:first-child {
-    color: $text-primary;
-    font-size: 20px;
-  }
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.2;
 }
 .experience-card .experience-contributions {
   margin: 0 0 12px;
@@ -99,13 +125,13 @@
 .experience-current {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 4px 9px;
-  border: 1px solid var(--border-hover, #efb67e40);
+  gap: 4px;
+  padding: 2px 5px;
+  border: 1px solid var(--border-hover);
   border-radius: 999px;
-  background: var(--chip-background, #efb67e0b);
-  color: $accent;
-  font-size: 10px;
+  background: var(--chip-background);
+  color: var(--primary);
+  font-size: 9px;
   font-weight: 600;
   line-height: 1.5;
   &::before {
@@ -117,7 +143,7 @@
   }
 }
 .experience-card.is-current {
-  border-color: var(--border-hover, #efb67e40);
+  border-color: var(--border-hover);
 }
 .experience-meta {
   display: flex;
@@ -150,11 +176,11 @@
     margin-top: 12px;
   }
   li::marker {
-    color: $accent;
+    color: var(--primary);
   }
 }
 .experience-label {
-  color: $accent;
+  color: var(--primary);
   font: 500 10px/1.8 $font-heading;
   letter-spacing: 1.2px;
   text-transform: uppercase;
@@ -183,7 +209,7 @@
     }
     > span {
       font-size: 20px;
-      color: $accent;
+      color: var(--primary);
     }
   }
   &[open] {
@@ -205,7 +231,7 @@
   border-radius: 14px;
   background: var(--chip-background, #ffffff03);
   > svg {
-    color: $accent;
+    color: var(--primary);
     flex-shrink: 0;
     margin-top: 5px;
   }
@@ -222,32 +248,21 @@
 }
 @include up(mobile) {
   .experience-timeline {
-    padding-left: 25px;
+    padding-left: 108px;
     > li::before {
-      left: -30px;
+      left: -109px;
     }
   }
   .experience-card {
-    display: grid;
-    grid-template-columns: 112px minmax(0, 1fr);
-    gap: 28px;
+    display: block;
     padding: 30px;
   }
-  .experience-period {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    margin: 0;
-    padding: 0 24px 0 0;
-    border-bottom: 0;
-    border-right: 1px solid $border-subtle;
-    > time:first-child {
-      font-size: 28px;
-      letter-spacing: -1px;
-    }
+  .experience-timeline-date {
+    left: -99px;
+    width: 86px;
   }
-  .experience-period-separator {
-    font-size: 12px;
+  .experience-year-start {
+    font-size: 21px;
   }
   .company-monogram {
     width: 48px;
@@ -259,5 +274,50 @@
   }
   .education-card {
     padding: 26px;
+  }
+}
+
+@include down(mobile) {
+  .experience-header {
+    align-items: center;
+    flex-direction: row;
+    gap: 14px;
+  }
+  .experience-card {
+    padding: 18px 16px;
+  }
+  .company-monogram.has-logo {
+    width: 112px;
+    height: 52px;
+    flex: 0 0 112px;
+  }
+  .company-monogram.has-logo img {
+    width: 100%;
+    height: 100%;
+  }
+  .company-monogram--ntt-data img {
+    transform: none;
+  }
+  .experience-identity {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+  }
+  .experience-company {
+    font-size: 12px;
+  }
+  .experience-card h3 {
+    font-size: 17px;
+  }
+  .experience-summary {
+    margin: 18px 0;
+    font-size: 13px;
+  }
+  .experience-highlights {
+    padding-left: 17px;
+    font-size: 13px;
+  }
+  .experience-details {
+    margin-top: 18px;
   }
 }

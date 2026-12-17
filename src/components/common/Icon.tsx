@@ -16,12 +16,13 @@ import {
   LuTerminal,
   LuSun,
   LuMoon,
-  LuMonitor,
   LuMenu,
   LuX,
   LuMail,
 } from 'react-icons/lu'
-import { FaGithub, FaLinkedin } from 'react-icons/fa6'
+import { FaGithub, FaJava, FaLinkedin } from 'react-icons/fa6'
+import { SiDocker, SiPostgresql, SiSpring, SiSpringboot } from 'react-icons/si'
+import { VscAzure } from 'react-icons/vsc'
 import type { IconBaseProps, IconType } from 'react-icons'
 import type { IconName } from '../../types/portfolio'
 
@@ -45,10 +46,15 @@ const icons: Record<IconName, IconType> = {
   globe: LuGlobe,
   sun: LuSun,
   moon: LuMoon,
-  monitor: LuMonitor,
   menu: LuMenu,
   x: LuX,
   mail: LuMail,
+  java: FaJava,
+  spring: SiSpring,
+  webflux: SiSpringboot,
+  docker: SiDocker,
+  postgresql: SiPostgresql,
+  azure: VscAzure,
 }
 
 type IconProps = IconBaseProps & { name: IconName }
